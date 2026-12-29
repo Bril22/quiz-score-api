@@ -46,3 +46,6 @@ app.onError((err, c) => {
   console.error(err)
   return c.json({ error: 'Something went wrong' }, 500)
 })
+
+// Vercel runs the app from this export. Render and local runs start it in server.ts.
+export default app
